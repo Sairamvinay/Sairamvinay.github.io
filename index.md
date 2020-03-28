@@ -4,10 +4,9 @@
 
 
 ## Contact Me:
-
 [Linkedin](https://www.linkedin.com/in/sairamvinay/)
 
-[GitHub:](https://github.com/Sairamvinay)
+[GitHub](https://github.com/Sairamvinay)
 
 Email: If you have any questions, please contact me at ‘saivijay[at]ucdavis[dot]edu‘
 
