@@ -5,10 +5,9 @@
 
 ## Contact Me:
 [Linkedin](https://www.linkedin.com/in/sairamvinay/)
-
 [GitHub](https://github.com/Sairamvinay)
 
-Email: If you have any questions, please contact me at ‘saivijay[at]ucdavis[dot]edu‘
+Email: If you have any questions, please contact me at `saivijay[at]ucdavis[dot]edu`
 
 ## About Me
 I am Sairamvinay Vijayaraghavan, a fourth year undergraduate in **_University of California, Davis_** currently majoring in [**Computer Science and Engineering (CSE)**](https://cs.ucdavis.edu/undergraduate) and minoring in [**Mathematics**](https://www.ucdavis.edu/minors/mathematics). I am an aspiring Machine Learning Scientist and Data Scientist with particular interests in the field of **Natural Language Processing (NLP)**.
