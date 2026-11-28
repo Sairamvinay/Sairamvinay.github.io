@@ -1,22 +1,27 @@
-# Sairamvinay Vijayaraghavan — Portfolio
+# Sairamvinay Vijayaraghavan — Academic & ML Portfolio
 
-A responsive, multi-page static portfolio for GitHub Pages. No build tools or dependencies are required.
+Six static pages for GitHub Pages. No dependencies, build step, analytics, or backend. Works offline apart from external profile and paper links.
 
-## Preview locally
+## Preview
+Run `python3 -m http.server 8000` in this directory and open http://localhost:8000.
 
-Run `python3 -m http.server 8000` from this directory and open http://localhost:8000.
+## Pages
+- index.html: profile, biography, selected research, and news
+- research.html: four dissertation studies and earlier projects
+- publications.html: searchable conference, workshop, and manuscript entries
+- experience.html: TikTok, Google/YouTube, GBM, UC Davis Health, Innovation Minds, education, and skills
+- service.html: EARL, teaching, reviewing, mentorship, certifications
 
-## Publish to GitHub Pages
+Shared styles are in assets/style.css. Interactions are in assets/site.js. The thesis PDF is in assets/documents/. The resume file, email contact links, and dissertation page have been removed. The site uses system fonts, so no third-party assets are required to render it.
 
-Copy these files into the existing Sairamvinay.github.io repository, retaining `.nojekyll`. In GitHub Settings → Pages, select Deploy from a branch, your branch (master or main), and / (root). GitHub Pages availability for private repositories depends on your GitHub plan; check the repository’s Pages settings.
+## Source reconciliation
+Content was updated from the November 2026 resume, LinkedIn PDF export, dissertation, and the public LinkedIn profile. GBM internship months differ between resume (July–September) and LinkedIn (August–October), so the page shows 2020. The bachelor's wording follows LinkedIn and the original site (Computer Science and Engineering), while the resume shortens it to Computer Science. Current TikTok work is described without internal performance numbers. Google internship metrics are from the supplied resume. Publication statuses follow the resume; manuscripts are labeled explicitly.
 
-## Edit content
+The results explorer uses Tables 5.4–5.6 in the dissertation (printed pages 91–93). Relative improvements compare Stage 2 with Stage 1 on the selected dataset. Sports Stage-1 NDCG@5 is 0.1879, as reported in Table 5.6.
 
-- `index.html`: introduction, background, and updates
-- `research.html`: research directions and publication links
-- `experience.html`: industry experience and education
-- `service.html`: workshops, teaching, and mentorship
-- `assets/style.css`: shared design and responsive layouts
-- `assets/site.js`: mobile navigation
+## GitHub Pages
+Copy the directory contents into the original Sairamvinay.github.io repository. Preserve `.nojekyll`. Choose the correct branch and / (root) in repository Settings → Pages. No hosting credentials or configuration for another provider are included. This local draft does not publish itself.
 
-The previous homepage is preserved in `archive/original-homepage.md`. The original profile images remain in `images/`; the new design uses a monogram until a current photo is selected. Google Scholar, LinkedIn, and GitHub links use the supplied profiles. Publication details remain linked to Google Scholar rather than being reconstructed. Review current roles, workshop descriptions, and content before public release.
+The original homepage remains in archive/original-homepage.md and original photos remain in images/. The monogram can be replaced with a current portrait later.
+
+The CV is an on-site page at cv.html, with education, experience, service, and honors. No downloadable resume or email address is included. Publications are ordered newest first, with future workshops marked upcoming. The homepage news dates distinguish announcements in 2026 from workshop events in 2027.
